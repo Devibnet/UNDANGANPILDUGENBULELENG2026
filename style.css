@@ -1,0 +1,1525 @@
+/* === Import Font Elegan === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* ==== ✦ BAGIAN PUJI SYUKUR / #opening ✦ ==== */
+#opening.opening-section {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.opening-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.opening-text {
+  flex: 1;
+  font-family: 'Montserrat', sans-serif;
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.opening-text h2 {
+  font-size: 2.5rem;
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+.opening-text .emoji {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.quote {
+  font-style: italic;
+  color: #FFD700;
+  border-left: 4px solid #FFD700;
+  padding-left: 16px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.penutup {
+  margin-top: 30px;
+  font-weight: bold;
+  color: #FFD700;
+}
+
+.opening-image img {
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3), 0 0 0 3px #FFD700;
+  border: 2px solid #000000;
+}
+
+/* Responsive 2 kolom */
+@media screen and (min-width: 768px) {
+  .opening-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .opening-text {
+    flex: 1;
+    padding-right: 40px;
+  }
+
+  .opening-image {
+    flex: 1;
+  }
+}
+
+/* ==== ✦ ANIMASI UMUM ✦ ==== */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section {
+  animation: fadeInUp 1s ease both;
+}
+
+/* ==== ✦ TOMBOL SHINE ✦ ==== */
+.btn-buka::after,
+.btn-wa::after,
+.nav-btns button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(255,255,255,0.4), rgba(255,255,255,0));
+  transform: skewX(-20deg);
+}
+
+.btn-buka,
+.btn-wa,
+.nav-btns button {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-buka:hover::after,
+.btn-wa:hover::after,
+.nav-btns button:hover::after {
+  animation: shine 0.75s forwards;
+}
+
+@keyframes shine {
+  100% {
+    left: 125%;
+  }
+}
+
+/* ==== ✦ GALERI HOVER ✦ ==== */
+.galeri img:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+  transition: all 0.3s ease;
+}
+
+/* ==== ✦ BODY & DASAR ✦ ==== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #000000;
+  color: #FFD700;
+  scroll-behavior: smooth;
+}
+
+/* ══════════════ ✦ HERO SECTION: Halaman Utama ✦ ══════════════ */
+.hero-section {
+  background: url('foto/all.jpeg') center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-section .overlay {
+  background-color: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-section .hero-content {
+  animation: fadeInUp 1s ease-in-out;
+  max-width: 800px;
+  width: 100%;
+  padding: 0 1rem; /* ✔️ Jaga agar tetap rapi di mobile */
+  box-sizing: border-box;
+}
+
+.hero-section .judul-utama {
+  font-size: 2.3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #fffbe6;
+  display: block;
+}
+
+.hero-section .judul-sub {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #FFD700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .judul-sub .tahun {
+  color: #ffffff;
+  background: #6A1B9A;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+
+.hero-section .hero-subtext {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #e0e0e0;
+}
+
+/* ─── Tombol Buka Undangan ─── */
+.hero-section .btn-buka {
+  margin-top: 2rem;
+  background-color: #000000;
+  color: #FFD700;
+  padding: 0.9rem 2rem;
+  border: 2px solid #FFD700;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s ease, background 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.hero-section .btn-buka:hover {
+  transform: scale(1.05);
+  background-color: #1a1a1a;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+.hero-section .btn-buka::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(255, 215, 0, 0.4), rgba(255, 215, 0, 0));
+  transform: skewX(-20deg);
+}
+
+.hero-section .btn-buka:hover::after {
+  animation: shine 0.75s forwards;
+}   
+
+
+.hero-logo {
+  position: absolute;
+  top: 0; /* ✅ Letakkan tepat di atas halaman */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+}
+
+.hero-logo img {
+  width: 500x;       /* ✅ Ukuran besar default */
+  max-width: 100vw;    /* ✅ Responsif untuk mobile */
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 0 12px rgba(0, 0, 0, 0.3));
+  animation: fadeInDown 1s ease-out;
+}
+
+
+
+.hero-logo img {
+  width: 180px;       /* ✅ Ukuran dasar logo diperbesar lagi */
+  max-width: 40vw;    /* ✅ Logo lebih fleksibel di layar kecil */
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.3));
+  animation: fadeInDown 1s ease-out;
+}
+
+
+
+/* Animasi opsional */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ==== ✦ BAGIAN-BAGIAN LAIN ✦ ==== */
+.content {
+  padding: 2rem;
+  text-align: center;
+  background-color: #000000;
+}
+
+
+.lokasi-button, .wa-button {
+  background: #000000;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 1rem;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+/* ==== 🌺 RESET & NUANSA UMUM ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #000000, #1a1a1a);
+  color: #FFD700;
+  scroll-behavior: smooth;
+}
+
+/* ==== 🌸 ORNAMEN & ANIMASI ==== */
+@keyframes bounce-in {
+  0% { transform: scale(0.9); opacity: 0; }
+  60% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ==== 🌸 GALERI SECTION ==== */
+.galeri-section {
+  padding: 5rem 2rem;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  border-radius: 2rem;
+  margin: 4rem auto;
+  max-width: 1150px;
+  border: 6px double #FFD700;
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3), 0 0 0 3px #000000;
+  position: relative;
+  animation: bounce-in 1.2s ease-out;
+}
+
+
+.galeri-section::before {
+  left: 20px;
+}
+.galeri-section::after {
+  right: 20px;
+}
+
+/* ==== 🏵️ JUDUL ==== */
+.galeri-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #FFD700;
+  font-family: 'Gloock', serif;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 2rem;
+  position: relative;
+  text-shadow: 2px 2px 0px #000000, 4px 4px 0px rgba(255, 215, 0, 0.3);
+  animation: float 4s ease-in-out infinite;
+}
+
+.galeri-title::before,
+.galeri-title::after {
+  font-size: 1.8rem;
+  position: absolute;
+  top: 0;
+  color: #D4AF37;
+  animation: spin-slow 8s linear infinite;
+}
+
+.galeri-title::before {
+  left: -2.5rem;
+}
+
+.galeri-title::after {
+  right: -2.5rem;
+}
+
+/* ==== 🖼️ GRID GALERI ==== */
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  animation: bounce-in 1s ease-in-out;
+}
+
+.galeri-grid img {
+  width: 100%;
+  border-radius: 1.5rem;
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  border: 5px solid #fff;
+  outline: 3px solid #000000;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2), 0 0 0 2px #FFD700;
+}
+
+.galeri-grid img:hover {
+  transform: rotate(-2deg) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3), 0 0 0 3px #FFD700;
+  cursor: zoom-in;
+}
+
+/* ==== 🌴 FOOTER ==== */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(to right, #000000, #1a1a1a);
+  color: #FFD700;
+  font-family: 'Pacifico', cursive;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+  border-top: 5px dotted #D4AF37;
+  box-shadow: 0 -6px 15px rgba(255, 215, 0, 0.3);
+  position: relative;
+}
+
+
+/* ==== 📱 RESPONSIF ==== */
+@media (max-width: 600px) {
+  .galeri-title {
+    font-size: 2.2rem;
+  }
+
+  .galeri-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .galeri-section {
+    padding: 3rem 1rem;
+  }
+
+  .galeri-title::before,
+  .galeri-title::after {
+    font-size: 1.5rem;
+    top: -0.4rem;
+  }
+}
+
+
+/* ==== ✦ HOME SECTION ✦ ==== */
+.home-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 2rem 5%;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  border: 2px solid #FFD700;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.2);
+}
+
+.home-text {
+  flex: 1;
+  min-width: 280px;
+  max-width: 600px;
+}
+
+.home-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #FFD700;
+  margin-bottom: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  text-shadow: 2px 2px 0px #000000, 4px 4px 0px rgba(255, 215, 0, 0.3);
+}
+
+.home-description {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.home-nav {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+/* Tombol Ikon Bulat Lucu */
+.icon-btn {
+  width: 60px;
+  height: 60px;
+  background: #000000;
+  border: 2px solid #FFD700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(255, 215, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  position: relative;
+  animation: floaty 3s ease-in-out infinite;
+}
+
+.icon-btn:hover {
+  transform: scale(1.15) rotate(-5deg);
+  background: #1a1a1a;
+  border-color: #FFC107;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+}
+
+.icon-btn svg {
+  width: 28px;
+  height: 28px;
+  fill: #FFD700;
+  transition: fill 0.3s ease;
+}
+
+/* Tooltip lucu saat hover (opsional) */
+.icon-btn::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: -30px;
+  background: #000000;
+  color: #FFD700;
+  border: 1px solid #FFD700;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(5px);
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gambar Home */
+.home-image {
+  flex: 1;
+  text-align: center;
+  min-width: 280px;
+}
+
+.home-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3), 0 0 0 3px #FFD700;
+  border: 2px solid #000000;
+}
+
+/* Efek lucu mengambang */
+@keyframes floaty {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+  .home-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-text, .home-image {
+    max-width: 100%;
+  }
+
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .icon-btn {
+    width: 50px;
+    height: 50px;
+  }
+
+  .icon-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* RESPONSIF HP & TABLET */
+@media (max-width: 768px) {
+  .home-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .home-nav {
+    justify-content: center;
+  }
+
+  .home-image img {
+    margin-top: 1.5rem;
+  }
+}  
+
+.kalender-section {
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  border: 2px solid #FFD700;
+  padding: 3.5rem 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(255, 215, 0, 0.3);
+  max-width: 720px;
+  margin: 2rem auto;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.8s ease-in-out both;
+}
+
+.kalender-title {
+  max-width: 800px;
+  font-size: 2.4rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #FFD700;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  text-transform: uppercase; /* opsional, agar terlihat lebih tegas */
+  letter-spacing: 1px; /* opsional, agar judul lebih elegan */
+  text-shadow: 2px 2px 0px #000000, 4px 4px 0px rgba(255, 215, 0, 0.3);
+}
+
+.kalender-title::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  font-weight: bold;
+  background: linear-gradient(to right, #FFD700, #FFC107);
+  display: block;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+  box-shadow: 0 2px 8px rgba(255, 215, 0, 0.5);
+}
+
+.kalender-card {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  border: 2px solid #FFD700;
+  border-radius: 1.25rem;
+  padding: 2rem 2.5rem;
+  color: #FFD700;
+  box-shadow: 0 12px 28px rgba(255, 215, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kalender-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px rgba(255, 215, 0, 0.4);
+  border-color: #FFC107;
+}
+
+.kalender-icon {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(3px);
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.15), 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.kalender-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: white;
+}
+
+.kalender-info {
+  text-align: left;
+}
+
+.kalender-info p {
+  margin: 0.5rem 0;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.rundown-button-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.rundown-button {
+  display: inline-block;
+  background: #000000;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.rundown-button:hover {
+  background: #1a1a1a;
+  border-color: #FFC107;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(255, 215, 0, 0.5);
+}
+
+
+@media (max-width: 600px) {
+  .kalender-card {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .kalender-info {
+    text-align: center;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lokasi-section {
+  padding: 0;
+}
+
+.lokasi-main-card {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  border: 2px solid #FFD700;
+  padding: 3rem 2.5rem;
+  border-radius: 2rem;
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+  max-width: 850px;
+  margin: 4rem auto;
+  text-align: center;
+  animation: fadeInUp 1s ease-out both;
+  position: relative;
+  overflow: hidden;
+}
+
+.lokasi-main-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255, 215, 0, 0.08), transparent 70%);
+  animation: shineLoop 8s linear infinite;
+  z-index: 0;
+}
+
+.lokasi-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  margin-bottom: 2.5rem;
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  text-shadow: 2px 2px 0px #FFD700, 4px 4px 0px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.5px;
+}
+
+.lokasi-info-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  background: rgba(255, 215, 0, 0.08);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 1.5rem;
+  padding: 2rem 2.5rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.lokasi-icon {
+  background: linear-gradient(135deg, #FFD700, #FFC107);
+  padding: 1.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.lokasi-text {
+  text-align: left;
+}
+
+.lokasi-text p {
+  margin: 0.6rem 0;
+  font-size: 1.05rem;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.lokasi-text p strong {
+  color: #FFD700;
+  font-weight: 700;
+}
+
+.lokasi-maps-container {
+  width: 100%;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 1;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.2);
+}
+
+.lokasi-maps-container iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+}
+
+.lokasi-button {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #FFD700 0%, #FFC107 100%);
+  color: #000000;
+  border: none;
+  padding: 1.2rem 2rem;
+  border-radius: 1.2rem;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.lokasi-button:hover {
+  background: linear-gradient(135deg, #FFC107 0%, #FFD700 100%);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(255, 215, 0, 0.5);
+}
+
+.lokasi-button:active {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 215, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .lokasi-main-card {
+    margin: 2rem 1rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .lokasi-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .lokasi-info-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .lokasi-text {
+    text-align: center;
+  }
+
+  .lokasi-maps-container iframe {
+    height: 300px;
+  }
+}   
+
+
+.konfirmasi-section {
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  border: 2px solid #FFD700;
+  padding: 4rem 2.5rem;
+  text-align: center;
+  border-radius: 2rem;
+  max-width: 800px;
+  margin: 6rem auto;
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+  animation: fadeInUp 1s ease-out both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: visible;
+}
+
+.konfirmasi-section::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255, 215, 0, 0.1), transparent 70%);
+  animation: shineLoop 8s linear infinite;
+  z-index: 0;
+}
+
+.konfirmasi-section:hover {
+  transform: scale(1.015);
+  box-shadow: 0 14px 40px rgba(255, 215, 0, 0.4);
+  border-color: #FFC107;
+}
+
+.konfirmasi-title {
+  font-size: 2.8rem;
+  color: #000000;
+  margin-bottom: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0px #FFD700, 4px 4px 0px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.konfirmasi-description {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-top: 0.5rem;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.3px;
+}
+
+.btn-konfirmasi-wa {
+  display: block;
+  width: 100%;
+  padding: 1.3rem 2.5rem;
+  background: linear-gradient(135deg, #FFD700 0%, #FFC107 100%);
+  color: #000000;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 16px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.5px;
+  margin-top: 2rem;
+}
+
+.btn-konfirmasi-wa:hover {
+  background: linear-gradient(135deg, #FFC107 0%, #FFD700 100%);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(255, 215, 0, 0.5);
+}
+
+.btn-konfirmasi-wa:active {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 215, 0, 0.3);
+}
+
+/* ✨ Animasi Tambahan */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shineLoop {
+  0% {
+    transform: rotate(0deg);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.1;
+  }
+  100% {
+    transform: rotate(360deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(255, 215, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+  }
+}
+
+/* Animasi masuk dari bawah */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ✦ FORM KONFIRMASI STYLES ✦ */
+.form-konfirmasi {
+  max-width: 650px;
+  margin: 3rem auto;
+  position: relative;
+  z-index: 1;
+  padding: 3rem;
+  background: rgba(26, 26, 26, 0.6);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.form-group {
+  margin-bottom: 2.5rem;
+  text-align: left;
+  animation: slideInUp 0.5s ease-out backwards;
+}
+
+.form-group:nth-child(1) { animation-delay: 0.1s; }
+.form-group:nth-child(2) { animation-delay: 0.2s; }
+.form-group:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-label {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #FFD700;
+  margin-bottom: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 1.1rem 1.5rem;
+  border: 2px solid #FFD700;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.1);
+}
+
+.form-select:hover,
+.form-textarea:hover {
+  border-color: #FFC107;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.2);
+}
+
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #FFD700;
+  background: linear-gradient(135deg, #2a2a2a 0%, #3a3a3a 100%);
+  box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.25), 0 8px 25px rgba(255, 215, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23FFD700' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.2rem center;
+  padding-right: 2.5rem;
+}
+
+.form-select option {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 0.8rem;
+}
+
+.form-select option:hover {
+  background-color: #FFD700;
+  color: #000000;
+}
+
+.radio-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 1rem 1.8rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #262626 100%);
+  border: 2px solid #FFD700;
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex: 1;
+  min-width: 140px;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.15);
+  position: relative;
+}
+
+.radio-label:hover {
+  background: linear-gradient(135deg, #262626 0%, #1a1a1a 100%);
+  border-color: #FFD700;
+  color: #FFD700;
+  box-shadow: 0 6px 18px rgba(255, 215, 0, 0.25);
+  transform: translateY(-3px);
+}
+
+.radio-label input[type="radio"] {
+  margin-right: 0.8rem;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  accent-color: #FFD700;
+}
+
+.radio-label input[type="radio"]:checked + span {
+  color: #FFD700;
+  font-weight: 700;
+}
+
+.radio-label.checked {
+  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+  border-color: #FFD700;
+  color: #FFD700;
+  box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.25), 0 6px 20px rgba(255, 215, 0, 0.25);
+  transform: translateY(-3px);
+}
+
+.radio-label.checked span {
+  color: #FFD700;
+  font-weight: 700;
+}
+
+/* Responsive untuk form */
+@media (max-width: 1000px) {
+  .form-konfirmasi {
+    margin: 2rem auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .radio-label {
+    min-width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  .form-label {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .form-select,
+  .form-textarea {
+    font-size: 0.95rem;
+    padding: 1rem 1.2rem;
+  }
+
+  .form-group {
+    margin-bottom: 2rem;
+  }
+
+  .konfirmasi-section {
+    padding: 2.5rem 1.5rem;
+    margin: 3rem 1rem;
+  }
+
+  .konfirmasi-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .konfirmasi-description {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .btn-konfirmasi-wa {
+    padding: 1.2rem 2rem;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+}
+
+/* ============================================================
+   THEME OVERRIDES (Clean + Minimal Card)
+   Goal: warna elegan & menarik + card hanya untuk yang perlu
+   ============================================================ */
+:root {
+  --bg: #fff7ef;          /* ivory hangat */
+  --bg-2: #fff2df;        /* ivory 2 */
+  --surface: #ffffff;     /* card seperlunya */
+  --text: #1a1a1a;        /* teks utama */
+  --muted: #5f5f5f;       /* teks pendukung */
+  --primary: #5b2a6d;     /* ungu elegan */
+  --primary-2: #7b1fa2;   /* ungu terang */
+  --accent: #d4af37;      /* emas */
+  --accent-2: #f0c75e;    /* emas terang */
+  --border: rgba(26, 26, 26, 0.10);
+  --shadow: 0 12px 30px rgba(26, 26, 26, 0.10);
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --ring: 0 0 0 3px rgba(212, 175, 55, 0.25);
+  --container: 1100px;
+
+  --font-sans: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --font-display: 'Gloock', 'Cormorant Garamond', serif;
+}
+
+html, body {
+  background: linear-gradient(to bottom, var(--bg), var(--bg-2)) !important;
+  color: var(--text) !important;
+}
+
+body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: var(--font-sans) !important;
+  line-height: 1.65;
+}
+
+/* Base section: clean (bukan card) */
+.content {
+  background: transparent !important;
+  padding: clamp(2.25rem, 5vw, 4.25rem) 1.25rem !important;
+}
+
+/* Section containers: hilangkan “card besar” */
+#opening.opening-section,
+.home-container,
+.kalender-section,
+.lokasi-section,
+.konfirmasi-section,
+.galeri-section {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Typography colors */
+.opening-text,
+.home-description,
+.lokasi-text p,
+.konfirmasi-description,
+.kalender-info p {
+  color: var(--muted) !important;
+}
+
+/* Improve overall readability on light theme */
+.hero-section .hero-subtext {
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+a {
+  color: var(--primary);
+}
+
+a:hover {
+  color: var(--primary-2);
+}
+
+/* Focus states (modern & accessible) */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: none;
+  box-shadow: var(--ring) !important;
+  border-radius: 10px;
+}
+
+.opening-text h2,
+.home-title,
+.kalender-title,
+.lokasi-title,
+.konfirmasi-title,
+.galeri-title {
+  color: var(--primary) !important;
+  text-shadow: none !important;
+  font-family: var(--font-display) !important;
+  letter-spacing: 0.2px;
+}
+
+.kalender-title::after {
+  background: linear-gradient(to right, var(--accent), var(--accent-2)) !important;
+  box-shadow: none !important;
+}
+
+.hero-section h1 {
+  font-family: var(--font-display);
+}
+
+.hero-section .judul-sub .tahun {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(240, 199, 94, 0.7) !important;
+  backdrop-filter: blur(6px);
+}
+
+/* Buttons: elegan ungu + aksen emas */
+.hero-section .btn-buka,
+.lokasi-button,
+.wa-button,
+.rundown-button,
+.btn-konfirmasi-wa {
+  background: linear-gradient(135deg, var(--primary), var(--primary-2)) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--accent) !important;
+  box-shadow: 0 10px 22px rgba(91, 42, 109, 0.22) !important;
+  border-radius: 999px !important;
+  letter-spacing: 0.2px;
+}
+
+.hero-section .btn-buka:hover,
+.lokasi-button:hover,
+.rundown-button:hover,
+.btn-konfirmasi-wa:hover {
+  transform: scale(1.05);
+  filter: brightness(1.03);
+  box-shadow: 0 14px 30px rgba(91, 42, 109, 0.28) !important;
+}
+
+.hero-section .btn-buka::after {
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0)) !important;
+}
+
+/* Icon navigation: minimal + elegan */
+.icon-btn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-2)) !important;
+  border: 2px solid var(--accent) !important;
+  box-shadow: 0 8px 18px rgba(91, 42, 109, 0.22) !important;
+}
+
+.icon-btn svg {
+  fill: #ffffff !important;
+}
+
+.icon-btn::after {
+  background: #ffffff !important;
+  color: var(--primary) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* Cards ONLY where needed */
+.kalender-card,
+.form-konfirmasi {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: var(--shadow) !important;
+  border-radius: var(--radius) !important;
+}
+
+.kalender-card {
+  border-left: 6px solid var(--accent) !important;
+}
+
+.kalender-icon {
+  background: rgba(212, 175, 55, 0.16) !important;
+  border-radius: 999px !important;
+}
+
+/* Form: bersih */
+.form-label {
+  color: var(--primary) !important;
+}
+
+.form-select,
+.form-textarea {
+  background: #ffffff !important;
+  color: var(--text) !important;
+  border: 1px solid rgba(26, 26, 26, 0.18) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.20) !important;
+}
+
+/* Radio: minimal */
+.radio-label {
+  background: #ffffff !important;
+  border: 1px solid rgba(26, 26, 26, 0.18) !important;
+  color: var(--text) !important;
+}
+
+.radio-label:hover {
+  border-color: var(--accent) !important;
+  background: rgba(212, 175, 55, 0.08) !important;
+  color: var(--text) !important;
+}
+
+.radio-label.checked {
+  background: rgba(91, 42, 109, 0.08) !important;
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(91, 42, 109, 0.12) !important;
+  color: var(--text) !important;
+}
+
+.radio-label.checked span {
+  color: var(--primary) !important;
+}
+
+/* Gallery: minimal (no big container card) */
+.galeri-grid img {
+  border: 4px solid #ffffff !important;
+  outline: 2px dashed rgba(212, 175, 55, 0.85) !important;
+  box-shadow: 0 10px 22px rgba(26, 26, 26, 0.12) !important;
+}
+
+/* Small visual separators to feel “designed” but still clean */
+.content + .content {
+  position: relative;
+}
+
+.content + .content::before {
+  content: "";
+  display: block;
+  height: 1px;
+  max-width: var(--container);
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  background: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.45), transparent);
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Footer: tetap elegan */
+footer {
+  background: linear-gradient(to right, var(--primary), #3b1b47) !important;
+  color: #ffffff !important;
+  border-top: 5px dotted var(--accent) !important;
+}
